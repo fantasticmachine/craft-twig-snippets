@@ -1,0 +1,57 @@
+/*
+ * Styled like the handles in Craft's settings tables (craft-copy-attribute in
+ * Craft's cp.css): small monospace text in a hairline box, then an icon.
+ */
+.twig-snippets-btn {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	gap: 5px;
+	height: 1.375rem;
+	margin-inline-start: 8px;
+	padding-inline: 5px;
+	border: 1px solid var(--border-hairline, rgba(51, 64, 77, 0.1));
+	border-radius: var(--button-border-radius, 4px);
+	background: transparent;
+	color: var(--fg-subtle, #606d7b);
+	font-family: SFMono-Regular, Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+	font-size: 0.6875rem;
+	line-height: 1;
+	white-space: nowrap;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.twig-snippets-btn:hover,
+.twig-snippets-btn:focus-visible {
+	border-color: var(--border-hairline-medium, rgba(51, 64, 77, 0.2));
+	color: var(--text-color, #1f2937);
+}
+
+/* A little larger than Craft's clipboard icon, so the braces don't read as brackets */
+.twig-snippets-btn-icon {
+	display: inline-flex;
+	width: 13px;
+	height: 13px;
+}
+
+.twig-snippets-btn-icon svg {
+	width: 100%;
+	height: 100%;
+	fill: currentColor;
+}
+
+.twig-snippets-btn.is-copied .twig-snippets-btn-icon {
+	color: var(--success-color, #0d7a4e);
+}
+
+/* "all fields snippet", by the field layout designer's heading */
+.twig-snippets-btn--labelled {
+	margin-block-end: 6px;
+}
+
+/* Entry forms: in the field heading, beside Craft's handle button */
+.field > .heading > .twig-snippets-btn {
+	margin-inline-start: 4px;
+	flex-shrink: 0;
+}
